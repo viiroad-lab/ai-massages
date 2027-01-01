@@ -1,0 +1,17 @@
+[package]
+name = "sms-native"
+edition.workspace = true
+license.workspace = true
+version.workspace = true
+description = "پل JNI هسته Rust برای اپ اندروید Ai Massages: سیاست صف + لایه انتقال peer"
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+sms-core = { path = "../sms-core" }
+sms-peer = { path = "../sms-peer" }
+tokio = { version = "1", features = ["rt-multi-thread", "time", "sync"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+jni = "0.21"
