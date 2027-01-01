@@ -1,3 +1,5 @@
+[فارسی](README-fa.md)
+
 # Ai Massages
 
 Okay, gossip first, because this app has a story. 📱
