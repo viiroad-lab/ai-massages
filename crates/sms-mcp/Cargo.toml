@@ -1,0 +1,15 @@
+[package]
+name = "sms-mcp"
+edition.workspace = true
+license.workspace = true
+version = "0.6.1"
+description = "سرور MCP Ai Massages (stdio، JSON-RPC) روی رله کور WSS + Noise IK"
+
+[dependencies]
+sms-core = { path = "../sms-core" }
+sms-peer = { path = "../sms-peer" }
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "time", "sync", "io-util", "io-std"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+rand = "0.8"
+base64 = "0.22"
