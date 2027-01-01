@@ -1,0 +1,6 @@
+id: "custom.sms-peer"
+title: "Ai Massages"
+description: "Read, search and send phone SMS and use the in-app Telegram/Bale/Rubika accounts and unified bulk sending through the local Rust MCP server and peer-encrypted Ai Massages Android app. Use for phone SMS and explicitly in-app messenger tasks."
+include_in_prompt: false
+require_auth: false
+aliases: ["پیامک گوشی", "ارسال پیامک", "sms-peer", "Ai Massages", "تلگرام داخل اپ", "بله داخل اپ", "روبیکا داخل اپ", "انبوه چندشبکه‌ای"]
