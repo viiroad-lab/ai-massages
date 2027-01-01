@@ -1,0 +1,21 @@
+[package]
+name = "sms-peer"
+edition.workspace = true
+license.workspace = true
+version.workspace = true
+description = "لایه انتقال peer Ai Massages: رله کور WSS + Noise IK، بدون سرور واسط ذخیره‌ساز"
+
+[dependencies]
+tokio = { version = "1", features = ["rt-multi-thread", "net", "time", "sync", "macros"] }
+tokio-tungstenite = { version = "0.26", default-features = false, features = ["rustls-tls-webpki-roots", "handshake"] }
+tokio-rustls = "0.26"
+rustls = { version = "0.23", default-features = false, features = ["ring", "std", "tls12"] }
+webpki-roots = "0.26"
+futures-util = "0.3"
+snow = "0.9"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.10"
+base64 = "0.22"
+rand = "0.8"
+k256 = { version = "0.13", features = ["schnorr"] }
