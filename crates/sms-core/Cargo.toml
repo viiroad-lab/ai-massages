@@ -1,0 +1,6 @@
+[package]
+name = "sms-core"
+edition.workspace = true
+license.workspace = true
+version.workspace = true
+description = "هسته مشترک اپ پیامک و MCP: صف ارسال امن، پروتکل همتا و سیاست محدودسازی"
